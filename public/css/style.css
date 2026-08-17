@@ -79,8 +79,11 @@ main {
     padding-left: 50px;
     gap: 40px;
     min-height: 100vh;
-} 
+}
 
+a {
+    text-decoration: none;
+}
 
 /* Footer */
 footer {
@@ -90,6 +93,10 @@ footer {
     padding: 15.25px;
     position: static;
     bottom: 0;
+}
+
+footer a {
+    color:  rgb(45, 113, 214);
 }
 
 
@@ -137,7 +144,7 @@ section {
     width: 100px;
     transition: background-color s;
 }
-.button:hover {         
+.button:hover {
     background-color: #24273a;
 }
 
@@ -169,7 +176,7 @@ section {
 .item-formulario input,textarea{
     background-color: #24273a;
     height: 60px;
-    width: 80%;
+    width: 90%;
     border-radius: 20px;
     font-family: 'Ubuntu', sans-serif;
     font-size: 17px;
